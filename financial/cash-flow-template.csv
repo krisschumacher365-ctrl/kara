@@ -1,0 +1,34 @@
+Month,Cash Beginning,Cash Inflows,Cash Outflows,Net Cash Flow,Cash Ending,Notes
+Month 1,0,0,0,0,0,
+Month 2,0,0,0,0,0,
+Month 3,0,0,0,0,0,
+Month 4,0,0,0,0,0,
+Month 5,0,0,0,0,0,
+Month 6,0,0,0,0,0,
+Month 7,0,0,0,0,0,
+Month 8,0,0,0,0,0,
+Month 9,0,0,0,0,0,
+Month 10,0,0,0,0,0,
+Month 11,0,0,0,0,0,
+Month 12,0,0,0,0,0,
+
+CASH INFLOWS DETAIL,,,,,,
+Category,Month 1,Month 2,Month 3,Month 4,Month 5,Month 6
+Sales Revenue,0,0,0,0,0,0
+Investments/Capital,0,0,0,0,0,0
+Loans,0,0,0,0,0,0
+Other Income,0,0,0,0,0,0
+TOTAL INFLOWS,0,0,0,0,0,0
+
+CASH OUTFLOWS DETAIL,,,,,,
+Category,Month 1,Month 2,Month 3,Month 4,Month 5,Month 6
+Inventory/COGS,0,0,0,0,0,0
+Salaries & Wages,0,0,0,0,0,0
+Rent,0,0,0,0,0,0
+Marketing,0,0,0,0,0,0
+Technology,0,0,0,0,0,0
+Professional Services,0,0,0,0,0,0
+Loan Payments,0,0,0,0,0,0
+Capital Expenditures,0,0,0,0,0,0
+Other Expenses,0,0,0,0,0,0
+TOTAL OUTFLOWS,0,0,0,0,0,0

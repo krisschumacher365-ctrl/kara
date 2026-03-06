@@ -1,0 +1,149 @@
+[
+    {
+        "id": "mtg-002",
+        "title": "Investor Pitch - TechVenture X",
+        "date": "2025-11-06",
+        "start_time": "14:00",
+        "end_time": "15:30",
+        "type": "Investor",
+        "location": "Virtual - Zoom",
+        "attendees": [
+            "David Park - Lead Investor",
+            "Angela Wu - Investment Analyst",
+            "Robert Hayes - TechVenture X CEO"
+        ],
+        "agenda": "Present TechVenture X business model\nFinancial projections and market analysis\nInvestment terms discussion\nQ&A session",
+        "notes": "Prepare pitch deck and financial models. Confirm Zoom link 1 hour before.",
+        "venture": "TechVenture X",
+        "recurring": false,
+        "status": "Scheduled"
+    },
+    {
+        "id": "mtg-003",
+        "title": "Client Onboarding - GlobalCorp",
+        "date": "2025-11-07",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "type": "Client",
+        "location": "Client Office, Downtown",
+        "attendees": [
+            "Jennifer Smith - GlobalCorp CEO",
+            "Tom Anderson - COO",
+            "Maria Garcia - Account Manager"
+        ],
+        "agenda": "Introduction and welcome\nReview service agreement\nProject timeline and milestones\nAssign points of contact",
+        "notes": "Bring welcome package and contract documents",
+        "venture": "Consulting Services",
+        "recurring": false,
+        "status": "Scheduled"
+    },
+    {
+        "id": "mtg-004",
+        "title": "Weekly Team Standup",
+        "date": "2025-11-10",
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "type": "Internal",
+        "location": "Virtual - Teams",
+        "attendees": [
+            "All Team Members"
+        ],
+        "agenda": "Weekly progress updates\nBlockers and challenges\nUpcoming priorities\nQuick wins celebration",
+        "notes": "Recurring every Monday. Keep it concise and focused.",
+        "venture": "Operations",
+        "recurring": true,
+        "status": "Scheduled"
+    },
+    {
+        "id": "mtg-005",
+        "title": "Partnership Discussion - Innovate Partners",
+        "date": "2025-11-08",
+        "start_time": "13:00",
+        "end_time": "14:30",
+        "type": "Partner",
+        "location": "Innovate Partners HQ",
+        "attendees": [
+            "Kevin Lee - Innovate Partners CEO",
+            "Rachel Green - Business Development",
+            "Chris Taylor - Legal Counsel"
+        ],
+        "agenda": "Explore strategic partnership opportunities\nDiscuss revenue sharing models\nReview legal framework\nNext steps and timeline",
+        "notes": "Potential for long-term collaboration. Bring partnership proposal draft.",
+        "venture": "Strategic Partnerships",
+        "recurring": false,
+        "status": "Scheduled"
+    },
+    {
+        "id": "mtg-006",
+        "title": "Board Meeting - November",
+        "date": "2025-11-15",
+        "start_time": "15:00",
+        "end_time": "17:00",
+        "type": "Internal",
+        "location": "Board Room",
+        "attendees": [
+            "Board Members",
+            "Executive Team",
+            "Financial Advisor"
+        ],
+        "agenda": "Monthly financial review\nPortfolio performance update\nNew venture proposals\nGovernance and compliance\nExecutive decisions and voting",
+        "notes": "Prepare comprehensive monthly reports. Quarterly review included this month.",
+        "venture": "Corporate Governance",
+        "recurring": true,
+        "status": "Scheduled"
+    },
+    {
+        "id": "mtg-007",
+        "title": "Product Demo - New Platform",
+        "date": "2025-11-12",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "type": "Client",
+        "location": "Virtual - WebEx",
+        "attendees": [
+            "ProspectCo Team",
+            "Demo Specialists"
+        ],
+        "agenda": "Platform capabilities overview\nLive demonstration\nCustomization options\nPricing discussion\nQ&A and next steps",
+        "notes": "Test all demo environments beforehand. Have backup screenshots ready.",
+        "venture": "SaaS Platform",
+        "recurring": false,
+        "status": "Scheduled"
+    },
+    {
+        "id": "mtg-008",
+        "title": "Due Diligence Review",
+        "date": "2025-11-05",
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "type": "Investor",
+        "location": "Conference Room B",
+        "attendees": [
+            "Legal Team",
+            "Financial Auditors",
+            "Investment Committee"
+        ],
+        "agenda": "Financial statements review\nLegal compliance verification\nRisk assessment\nInvestment recommendation",
+        "notes": "All documentation must be prepared and organized before meeting.",
+        "venture": "Acquisition Target Alpha",
+        "recurring": false,
+        "status": "Completed"
+    },
+    {
+        "id": "9ac5fa82-0938-41e3-bc30-a9018bef244b",
+        "title": "kris",
+        "date": "2025-11-08",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "type": "Client",
+        "location": "here",
+        "attendees": [
+            "kris and eric"
+        ],
+        "agenda": "we have to go back",
+        "notes": "",
+        "venture": "",
+        "recurring": false,
+        "status": "Scheduled"
+    }
+]

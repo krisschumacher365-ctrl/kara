@@ -1,0 +1,165 @@
+[
+  {
+    "id": "goal-001",
+    "title": "Expand Portfolio to 10 Active Projects",
+    "description": "Grow our portfolio from 3 to 10 active projects by acquiring or developing new ventures across different sectors.",
+    "category": "Growth",
+    "status": "In Progress",
+    "target_date": "2025-12-31",
+    "progress": 45,
+    "milestones": [
+      {
+        "name": "Identify 5 potential acquisition targets",
+        "completed": true
+      },
+      {
+        "name": "Secure funding for expansion",
+        "completed": true
+      },
+      {
+        "name": "Complete due diligence on 3 targets",
+        "completed": true
+      },
+      {
+        "name": "Finalize 2 new project acquisitions",
+        "completed": false
+      },
+      {
+        "name": "Launch internal development for 3 new projects",
+        "completed": false
+      },
+      {
+        "name": "Integrate all projects into portfolio management",
+        "completed": false
+      }
+    ]
+  },
+  {
+    "id": "goal-002",
+    "title": "Achieve $5M Annual Revenue",
+    "description": "Reach $5 million in annual recurring revenue through portfolio growth and operational efficiency improvements.",
+    "category": "Financial",
+    "status": "In Progress",
+    "target_date": "2025-12-31",
+    "progress": 62,
+    "milestones": [
+      {
+        "name": "Q1: $1M revenue milestone",
+        "completed": true
+      },
+      {
+        "name": "Q2: $2.5M cumulative revenue",
+        "completed": true
+      },
+      {
+        "name": "Q3: $3.75M cumulative revenue",
+        "completed": true
+      },
+      {
+        "name": "Q4: $5M total revenue",
+        "completed": false
+      }
+    ]
+  },
+  {
+    "id": "goal-003",
+    "title": "Build Strategic Partnership Network",
+    "description": "Establish partnerships with 10 key industry players to enhance market position and access to resources.",
+    "category": "Strategic",
+    "status": "In Progress",
+    "target_date": "2025-09-30",
+    "progress": 70,
+    "milestones": [
+      {
+        "name": "Map out potential partners in key sectors",
+        "completed": true
+      },
+      {
+        "name": "Initiate contact with 15 prospects",
+        "completed": true
+      },
+      {
+        "name": "Sign MOU with 5 partners",
+        "completed": true
+      },
+      {
+        "name": "Execute formal agreements with 3 partners",
+        "completed": true
+      },
+      {
+        "name": "Launch joint initiative with 2 partners",
+        "completed": false
+      },
+      {
+        "name": "Complete partnership portfolio review",
+        "completed": false
+      }
+    ]
+  },
+  {
+    "id": "goal-004",
+    "title": "Implement Automated Reporting System",
+    "description": "Deploy automated financial and operational reporting system to improve decision-making speed and accuracy.",
+    "category": "Operational",
+    "status": "Not Started",
+    "target_date": "2025-08-15",
+    "progress": 0,
+    "milestones": [
+      {
+        "name": "Evaluate reporting software options",
+        "completed": false
+      },
+      {
+        "name": "Select vendor and negotiate contract",
+        "completed": false
+      },
+      {
+        "name": "Design report templates and KPIs",
+        "completed": false
+      },
+      {
+        "name": "Integrate with existing systems",
+        "completed": false
+      },
+      {
+        "name": "Train team on new system",
+        "completed": false
+      },
+      {
+        "name": "Go live with automated reports",
+        "completed": false
+      }
+    ]
+  },
+  {
+    "id": "goal-005",
+    "title": "Reduce Operating Costs by 15%",
+    "description": "Optimize operations and renegotiate contracts to achieve 15% reduction in operational expenses without impacting quality.",
+    "category": "Financial",
+    "status": "Completed",
+    "target_date": "2025-06-30",
+    "progress": 100,
+    "milestones": [
+      {
+        "name": "Conduct comprehensive cost audit",
+        "completed": true
+      },
+      {
+        "name": "Identify top 10 cost reduction opportunities",
+        "completed": true
+      },
+      {
+        "name": "Renegotiate vendor contracts",
+        "completed": true
+      },
+      {
+        "name": "Implement process improvements",
+        "completed": true
+      },
+      {
+        "name": "Achieve 15% cost reduction target",
+        "completed": true
+      }
+    ]
+  }
+]

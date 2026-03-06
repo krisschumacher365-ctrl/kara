@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#eaf6ff"/>
+  <ellipse cx="128" cy="180" rx="60" ry="30" fill="#b3d8f7"/>
+  <g>
+    <path d="M128 60 Q140 40 160 60 Q180 80 170 110 Q160 140 128 130 Q96 140 86 110 Q76 80 96 60 Q116 40 128 60 Z" fill="#fff" stroke="#2a3a5e" stroke-width="4"/>
+    <path d="M128 60 Q135 55 140 60 Q145 65 140 70 Q135 75 128 70 Q121 65 128 60 Z" fill="#f7e6b3"/>
+    <path d="M128 130 Q130 150 140 160 Q150 170 128 180 Q106 170 116 160 Q126 150 128 130 Z" fill="#fff" stroke="#2a3a5e" stroke-width="3"/>
+    <ellipse cx="128" cy="80" rx="8" ry="5" fill="#2a3a5e"/>
+    <ellipse cx="110" cy="100" rx="4" ry="2" fill="#2a3a5e"/>
+    <ellipse cx="146" cy="100" rx="4" ry="2" fill="#2a3a5e"/>
+    <path d="M128 70 Q130 80 128 90 Q126 80 128 70 Z" fill="#2a3a5e"/>
+    <path d="M128 180 Q120 185 128 190 Q136 185 128 180 Z" fill="#2a3a5e"/>
+  </g>
+  <text x="128" y="220" text-anchor="middle" font-size="28" fill="#2a3a5e" font-family="Georgia">Pegasus</text>
+</svg>

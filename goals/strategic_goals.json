@@ -1,0 +1,32 @@
+{
+  "capital_target": {
+    "icon": "\ud83d\udcb0",
+    "label": "Capital Target",
+    "description": "$20,000 by end of Year 1",
+    "color": "gold"
+  },
+  "risk_limit": {
+    "icon": "\ud83d\udee1\ufe0f",
+    "label": "Risk Limit",
+    "description": "Maximum acceptable loss: $20,000",
+    "color": "red"
+  },
+  "current_capital": {
+    "icon": "\ud83d\udcca",
+    "label": "Current Capital",
+    "description": "$1,000",
+    "color": "yellow"
+  },
+  "focus": {
+    "icon": "\ud83c\udfaf",
+    "label": "Focus",
+    "description": "Food industry & personal services opportunities",
+    "color": "light"
+  },
+  "priority": {
+    "icon": "\ud83d\ude80",
+    "label": "Priority",
+    "description": "Launch first income-generating venture",
+    "color": "green"
+  }
+}

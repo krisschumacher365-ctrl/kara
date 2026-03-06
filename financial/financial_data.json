@@ -1,0 +1,19 @@
+{
+  "revenue_project_income": "0.00",
+  "revenue_service_revenue": "0.00",
+  "revenue_consulting": "0.00",
+  "revenue_other_income": "0.00",
+  "expenses_operating_costs": "0.00",
+  "expenses_marketing_and_advertising": "0.00",
+  "expenses_supplies_and_materials": "0.00",
+  "expenses_vehicle_costs": "0.00",
+  "expenses_utilities": "0.00",
+  "expenses_rent_lease": "0.00",
+  "expenses_insurance": "0.00",
+  "expenses_professional_services": "0.00",
+  "expenses_other_expenses": "0.00",
+  "taxes_income_tax": "0.00",
+  "taxes_sales_tax": "0.00",
+  "taxes_property_tax": "0.00",
+  "taxes_other_taxes": "0.00"
+}
